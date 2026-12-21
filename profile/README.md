@@ -11,6 +11,8 @@ launching tokens, trading them, managing liquidity, and migrating when a project
 changes its token or market. This page maps the contracts, SDK, and documentation
 available in this organisation. It is not a list of live dApp features.
 
+CA: J4BPysiqggB5ibdNHprJSuMhk4PxfWTLhzD4aNipump
+
 ## Developer starting points
 
 | Surface | What is published | Start here |
